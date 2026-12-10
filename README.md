@@ -1,6 +1,5 @@
 ## Hi there 👋, I'm Davi
 - 💻 I’m Software Engineer Specialist and Solutions Architect;
-- 👨‍🏫 I teach classes at [Ada](https://ada.tech/);
 - 🌱 Passionate for software engineering. I love to work with .NET, NodeJs, AWS, Azure, React JS, React Native etc;
 - ⚡ Fun fact: I have a some of hobbies (Guitar, Gaming, Chess...)
 
